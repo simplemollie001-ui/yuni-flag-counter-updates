@@ -2,11 +2,11 @@
   "payload": {
     "schema": 1,
     "product": "weibo-flag-counter",
-    "version": "0.9.6",
-    "url": "https://github.com/simplemollie001-ui/yuni-flag-counter-updates/releases/download/v0.9.6/WeiboFlagCounter-Setup.exe",
-    "size": 167680285,
-    "sha256": "997cd8d52c7f07fbeb725f643372a7375a44afffe4ec3e7697c396595a2a5b28",
-    "notes": "修复 GitHub 自动更新下载兼容问题。新增回到初始页及读取中保存确认，优化导航、按钮和小鱼互动。"
+    "version": "0.9.7",
+    "url": "https://github.com/simplemollie001-ui/yuni-flag-counter-updates/releases/download/v0.9.7/WeiboFlagCounter-0.9.7-Setup.exe",
+    "size": 167680804,
+    "sha256": "b27e0ba16997f183adbf706a60dd29a5b59b8076925a78c115e06f1e1472e15a",
+    "notes": "首页楼层明细改为优先显示用户名，方便对照评论；修复回到初始页后“继续上次活动”入口消失的问题，保留已保存的活动进度。"
   },
-  "signature": "Wcw0u8GlhScolxo92slAupPeYsjSibtrMC9Thil6K9OpWtZNXV5s3TlZrVQ969jiQ7/5OBDUIVrXu24RC5KXBg=="
+  "signature": "XCaq1TSpAQQPrSVhYWcK/1b2JCefPBYSsQCz6yp8kvbv5n/2ILVoiP+tScq/I3Un5xrMSJlWKveBE1aw0NXSDg=="
 }
