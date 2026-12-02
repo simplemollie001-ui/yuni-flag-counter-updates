@@ -2,11 +2,11 @@
   "payload": {
     "schema": 1,
     "product": "weibo-flag-counter",
-    "version": "0.9.7",
-    "url": "https://github.com/simplemollie001-ui/yuni-flag-counter-updates/releases/download/v0.9.7/WeiboFlagCounter-0.9.7-Setup.exe",
-    "size": 167680804,
-    "sha256": "b27e0ba16997f183adbf706a60dd29a5b59b8076925a78c115e06f1e1472e15a",
-    "notes": "首页楼层明细改为优先显示用户名，方便对照评论；修复回到初始页后“继续上次活动”入口消失的问题，保留已保存的活动进度。"
+    "version": "0.9.8",
+    "url": "https://github.com/simplemollie001-ui/yuni-flag-counter-updates/releases/download/v0.9.8/WeiboFlagCounter-0.9.8-Setup.exe",
+    "size": 167684027,
+    "sha256": "60231da70f4d39367c5bf4b423e94bd61351ab8f66105c4182f206ce63f91324",
+    "notes": "修复保存失败后的进度恢复、重复历史和单楼重试轮次；加强导入校验；支持用户名搜索、记住复查设置、导出后打开文件夹；精简重复的进度数据。"
   },
-  "signature": "XCaq1TSpAQQPrSVhYWcK/1b2JCefPBYSsQCz6yp8kvbv5n/2ILVoiP+tScq/I3Un5xrMSJlWKveBE1aw0NXSDg=="
+  "signature": "sigYeBPLf8RioAdVqpNodsPg+JVTZ4xnxETqxulryIxDiFakC8uTP/hcebNJJy2ybkWgvZbkpBipXEdQl2NsBA=="
 }
